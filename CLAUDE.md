@@ -1,5 +1,8 @@
 # Ricettario Serigrafia — Contesto progetto per Claude Code
 
+## Da fare: sicurezza (aperto dal 25/9/2026)
+- `doPost` in `Code.gs` non controlla chi scrive: il repo è pubblico (InuitB/ricettario-serigrafia, GitHub Pages) e chiunque apra la pagina può modificare o cancellare ricette (anche `azzeraMagazzino`). Marco vuole i tirocinanti in sola lettura → soluzione decisa: un codice verificato DENTRO lo script Google. **Il repo NON va reso privato** (si spengono GitHub Pages e i QR).
+
 ## 🎨 Laboratorio esperimenti + Famiglie colore (sessione 2026-07-12b)
 
 ### Famiglie colore — UNICA fonte di verità: `COLOR_FAMILIES`
