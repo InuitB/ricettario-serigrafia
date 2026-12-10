@@ -117,7 +117,10 @@ Presente **identico su desktop (`MagazzinMode`) e mobile (`MagazzinoMobile`)** �
 - **Inchiostri da riordinare** (lo può fare qualsiasi chat, senza aprire l'app): leggere
   `<Apps Script URL>?action=getInventario` (JSON pubblico) + catalogo `Inchiostri` (gviz CSV);
   da riordinare = grammi < soglia. `soglia` nel foglio è vuota → vale quella dell'app, **1000 g**
-  (impostazione `alertThreshold`, salvata solo nel browser). Gli inchiostri assenti dal Magazzino = 0 g.
+  (impostazione `alertThreshold`, salvata solo nel browser). **Eccezioni scritte nel foglio (Soglia_alert, 10/12):
+  AS 90, AS 91, AS 150 = 3000 g** (Marco: «di bianco ce ne vuole di più»). Gli inchiostri **mai ordinati**
+  (assenti dal Magazzino) **non vanno riordinati** (Marco, 10/12): contano solo quelli nel foglio Magazzino.
+- Prezzi per stimare un ordine: NON in questo repo (è pubblico) → `condivisi/fornitori-materiali.md`, riga SICO.
 - **Da fare in futuro** (Marco, 10/12): sul Mac poter scrivere i grammi della pesata con la tastiera
   del Mac (oggi solo tastierino su schermo); tastierino affiancato alla lista dell'inventario invece
   di una schermata a parte. Su iPhone/iPad il tastierino su schermo va bene così.
