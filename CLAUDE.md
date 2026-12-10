@@ -113,7 +113,11 @@ Presente **identico su desktop (`MagazzinMode`) e mobile (`MagazzinoMobile`)** �
 ### Scanner (`ScannerOverlay`) — 3 scopi + sottomodalità
 - **📦 Inventario**: conta in sessione. Sottomodalità **Sigillato +1kg** (scan → +1 barattolo = 1000g)
   e **⚖️ Pesa aperto** (scan → input peso lordo → netto = lordo − tara). Per lo stesso inchiostro si
-  sommano (N×1000 + netto aperto). Salva = **SOSTITUISCE** lo stock (assoluto).
+  sommano (N×1000 + somma degli aperti). Salva = **SOSTITUISCE** lo stock (assoluto).
+- **Più barattoli aperti dello stesso inchiostro si SOMMANO** (corretto il 10/12/2026: prima il 2° aperto
+  sostituiva il 1°). Ogni voce del conteggio è `{jars, opens:[g,…], open:somma, ord}`; `normTallyEntry`
+  converte le bozze vecchie (`open:N` → `opens:[N]`). Nella riga: «N aperti · Xg» + una pillola per barattolo
+  (tocco = togli quel barattolo, con conferma). Il −/+ della riga vale solo per i sigillati.
 - **➕ Nuovi barattoli**: solo sigillati; Salva = **AGGIUNGE** allo stock (`aggiungiCarico`).
 - **⌗ Impara codici**: mappa i barcode→inchiostro **senza contare kg**, con registro live.
 - **Mac/desktop (no touch → `navigator.maxTouchPoints===0`)**: SOLO lettore esterno (HID) + campo

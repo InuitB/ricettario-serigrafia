@@ -4221,6 +4221,13 @@ function useCameraScanner({enabled,onScan,videoRef}){
 }
 // Normalizza un codice per il confronto con la sigla inchiostro: "AS  40" ⇒ "AS40"
 const normInkCode = s => String(s||'').toUpperCase().replace(/\s+/g,'');
+// Voce del conteggio: {jars, opens:[g,…] (un numero per ogni barattolo aperto pesato), open:somma, ord}.
+// Le bozze vecchie avevano solo open:N → diventa opens:[N] (nessun dato perso).
+function normTallyEntry(v){
+  v=v||{}; let opens=Array.isArray(v.opens)?v.opens.map(x=>Math.max(0,Math.round(+x||0))).filter(x=>x>0):((+v.open||0)>0?[Math.round(+v.open)]:[]);
+  return {jars:Math.max(0,+v.jars||0),opens,open:opens.reduce((a,x)=>a+x,0),ord:+v.ord||0};
+}
+function normTally(t){ const o={}; Object.keys(t||{}).forEach(k=>{ o[k]=normTallyEntry(t[k]); }); return o; }
 
 // Legge la sessione inventario in pausa: la più recente tra locale (localStorage) e remota (condivisa).
 function invSessionSummary(s){
@@ -4264,7 +4271,10 @@ function ScannerOverlay({open, onPick, onClose, accent='#0033FF', tare=107}){
   const doFlash=k=>{ setFlash(k); if(flashT.current)clearTimeout(flashT.current); flashT.current=setTimeout(()=>setFlash(null),500); };
   const doToast=t=>{ setToast(t); if(toastT.current)clearTimeout(toastT.current); toastT.current=setTimeout(()=>setToast(null),1100); };
   const pushLog=(barcode,ink,status)=>setLog(l=>[{barcode,ink,status},...l.filter(e=>e.barcode!==barcode)].slice(0,60));
-  const bump=(ink,dj,openVal)=>{ const o=++seqRef.current; setTally(t=>{ const cur=t[ink]||{jars:0,open:0,ord:0}; return {...t,[ink]:{jars:Math.max(0,cur.jars+(dj||0)),open:openVal!=null?openVal:cur.open,ord:o}}; }); };
+  // addOpen = grammi netti di UN barattolo aperto: si AGGIUNGE agli altri aperti dello stesso inchiostro (mai sostituisce).
+  const bump=(ink,dj,addOpen)=>{ const o=++seqRef.current; setTally(t=>{ const cur=normTallyEntry(t[ink]); const opens=(addOpen!=null&&addOpen>0)?[...cur.opens,addOpen]:cur.opens; return {...t,[ink]:{jars:Math.max(0,cur.jars+(dj||0)),opens,open:opens.reduce((a,x)=>a+x,0),ord:o}}; }); };
+  // Toglie UN barattolo aperto (quello all'indice i) — per correggere una pesata sbagliata.
+  const removeOpen=(ink,i)=>{ setTally(t=>{ const cur=normTallyEntry(t[ink]); const opens=cur.opens.filter((_,j)=>j!==i); return {...t,[ink]:{...cur,opens,open:opens.reduce((a,x)=>a+x,0)}}; }); };
   const ricomincia=()=>{ if(typeof confirm==='undefined'||confirm('Svuotare il conteggio in corso?')){ setTally({}); seqRef.current=0; try{localStorage.removeItem(SKEY);}catch(e){} clearInvDraftRemote(); } };
 
   // All'apertura ripristina la sessione più recente tra locale e remota (ripresa multi-dispositivo).
@@ -4275,7 +4285,7 @@ function ScannerOverlay({open, onPick, onClose, accent='#0033FF', tare=107}){
     const pick=(local&&local.tally&&Object.keys(local.tally).length&&remote&&remote.tally&&Object.keys(remote.tally).length)
       ? ((local.ts||0)>=(remote.ts||0)?local:remote)
       : ((local&&local.tally&&Object.keys(local.tally).length)?local:remote);
-    if(pick&&pick.tally&&Object.keys(pick.tally).length){ setTally(pick.tally); setPurpose(pick.purpose||'inventario'); setSubMode(pick.subMode||'sigillato'); seqRef.current=pick.seq||0; }
+    if(pick&&pick.tally&&Object.keys(pick.tally).length){ setTally(normTally(pick.tally)); setPurpose(pick.purpose||'inventario'); setSubMode(pick.subMode||'sigillato'); seqRef.current=pick.seq||0; }
     else { setTally({}); setPurpose('inventario'); setSubMode('sigillato'); seqRef.current=0; }
   },[open]);
   // Salva la sessione in corso in locale a ogni modifica → sopravvive a chiusura/ricarica (stesso dispositivo).
@@ -4313,11 +4323,11 @@ function ScannerOverlay({open, onPick, onClose, accent='#0033FF', tare=107}){
     if(effSub==='pesare') startWeigh(inkCode); else addJar(inkCode);
   },[unknown,purpose,effSub]);
 
-  const confirmWeigh=()=>{ const g=parseFloat(String(gross).replace(',','.')); const net=(!isNaN(g)&&g>0)?Math.max(0,Math.round(g-tare)):0; if(weighFor){ bump(weighFor,0,net); doToast(weighFor+': '+net+'g aperto'); playBeep('saved'); } setWeighFor(null); setGross(''); };
+  const confirmWeigh=()=>{ const g=parseFloat(String(gross).replace(',','.')); const net=(!isNaN(g)&&g>0)?Math.max(0,Math.round(g-tare)):0; if(weighFor){ if(net>0){ bump(weighFor,0,net); doToast(weighFor+': +'+net+'g aperto'); } playBeep('saved'); } setWeighFor(null); setGross(''); };
   // Tastierino interno: NON dipende dalla tastiera iOS (che sparisce col lettore HID collegato)
   const grossKey=(k)=>{ if(k==='⌫'){ setGross(g=>String(g).slice(0,-1)); return; } if(k===','){ setGross(g=>(String(g).includes(',')||String(g).includes('.'))?g:((g||'0')+',')); return; } setGross(g=>(String(g||'')+k).replace(/^0+(\d)/,'$1')); };
 
-  const tallyRows=React.useMemo(()=>Object.keys(tally).map(k=>({ink:k,jars:tally[k].jars,open:tally[k].open,ord:tally[k].ord||0,grammi:tally[k].jars*1000+tally[k].open}))
+  const tallyRows=React.useMemo(()=>Object.keys(tally).map(k=>{ const e=normTallyEntry(tally[k]); return {ink:k,jars:e.jars,opens:e.opens,open:e.open,ord:e.ord,grammi:e.jars*1000+e.open}; })
     .filter(r=>r.jars>0||r.open>0).sort((a,b)=>b.ord-a.ord),[tally]);
   const totJars=tallyRows.reduce((s,r)=>s+r.jars,0);
   const totG=tallyRows.reduce((s,r)=>s+r.grammi,0);
@@ -4481,13 +4491,26 @@ function ScannerOverlay({open, onPick, onClose, accent='#0033FF', tare=107}){
               <div style={{flex:1,overflowY:'auto',padding:'0 2px',minHeight:0}}>
                 {tallyRows.length===0 && <div style={{textAlign:'center',color:'rgba(255,255,255,0.4)',fontFamily:'Nebulica',fontSize:13,padding:'18px 0'}}>{effSub==='pesare'?'Scansiona un barattolo aperto per pesarlo.':'Scansiona i barattoli sigillati: +1 kg ciascuno.'}</div>}
                 {tallyRows.map(r=>(
-                  <div key={r.ink} style={{display:'flex',alignItems:'center',gap:10,padding:'9px 10px',marginBottom:5,borderRadius:12,background:'rgba(255,255,255,0.08)'}}>
+                  <div key={r.ink} style={{padding:'9px 10px',marginBottom:5,borderRadius:12,background:'rgba(255,255,255,0.08)'}}>
+                  <div style={{display:'flex',alignItems:'center',gap:10}}>
                     <span style={{fontFamily:'Nebulica',fontWeight:700,fontSize:12,color:'#0B0B0B',background:'#fff',padding:'4px 9px',borderRadius:99,minWidth:48,textAlign:'center',flexShrink:0}}>{r.ink}</span>
                     <span style={{flex:1,minWidth:0,color:'rgba(255,255,255,0.8)',fontFamily:'Nebulica',fontSize:12,overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{inkName(r.ink)}</span>
-                    {r.open>0&&<span style={{fontFamily:'Nebulica',fontSize:11,color:'#4ade80',flexShrink:0}}>+{r.open}g</span>}
-                    <button onClick={()=>bump(r.ink,-1)} style={{width:28,height:28,borderRadius:99,border:'none',background:'rgba(255,255,255,0.16)',color:'#fff',fontSize:16,cursor:'pointer',flexShrink:0,lineHeight:1}}>−</button>
+                    <span style={{fontFamily:'Nebulica',fontSize:11,color:'rgba(255,255,255,0.55)',flexShrink:0}}>sigillati</span>
+                    <button onClick={()=>bump(r.ink,-1)} title="Togli un barattolo sigillato" style={{width:28,height:28,borderRadius:99,border:'none',background:'rgba(255,255,255,0.16)',color:'#fff',fontSize:16,cursor:'pointer',flexShrink:0,lineHeight:1}}>−</button>
                     <span style={{fontFamily:'Nebulica',fontWeight:700,fontSize:15,color:'#fff',minWidth:22,textAlign:'center',flexShrink:0}}>{r.jars}</span>
-                    <button onClick={()=>bump(r.ink,1)} style={{width:28,height:28,borderRadius:99,border:'none',background:'rgba(255,255,255,0.16)',color:'#fff',fontSize:16,cursor:'pointer',flexShrink:0,lineHeight:1}}>+</button>
+                    <button onClick={()=>bump(r.ink,1)} title="Aggiungi un barattolo sigillato" style={{width:28,height:28,borderRadius:99,border:'none',background:'rgba(255,255,255,0.16)',color:'#fff',fontSize:16,cursor:'pointer',flexShrink:0,lineHeight:1}}>+</button>
+                  </div>
+                  {r.opens.length>0&&(
+                    <div style={{display:'flex',alignItems:'center',flexWrap:'wrap',gap:6,marginTop:7,paddingLeft:2}}>
+                      <span style={{fontFamily:'Nebulica',fontWeight:700,fontSize:11,color:'#4ade80'}}>{r.opens.length===1?'1 aperto':r.opens.length+' aperti'}{r.opens.length>1?' · '+r.open+'g':''}</span>
+                      {r.opens.map((g,i)=>(
+                        <button key={i} onClick={()=>{ if(typeof confirm==='undefined'||confirm('Togliere il barattolo aperto da '+g+'g di '+r.ink+'?')) removeOpen(r.ink,i); }} title="Togli questo barattolo aperto"
+                          style={{display:'inline-flex',alignItems:'center',gap:5,border:'1px solid rgba(74,222,128,0.5)',background:'rgba(74,222,128,0.12)',color:'#4ade80',borderRadius:99,padding:'3px 8px 3px 10px',fontFamily:'Nebulica',fontWeight:700,fontSize:12,cursor:'pointer'}}>
+                          {g}g <span style={{fontSize:13,opacity:0.8}}>✕</span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
                   </div>
                 ))}
               </div>
