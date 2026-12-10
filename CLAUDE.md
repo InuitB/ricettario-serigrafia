@@ -3,7 +3,7 @@
 ## Adesso (10/12/2026 · chat «Ricettario: inventario inchiostri e riordino»)
 - Fatto 10/12: scanner, i barattoli aperti dello stesso inchiostro si sommano (commit 2f1741e, provato in copia locale, online).
 - Fatto 10/12: primo inventario completo chiuso; soglie 3 kg per AS 90/91/150 scritte e verificate nel foglio.
-- Tocca a te, Marco: decidere l'ordine Sico (stima data in chat) e se aggiungere i prezzi fluo/quadri alla nota fornitori.
+- Tocca a te, Marco: decidere l'ordine Sico (stima data in chat; prezzi al litro nella nota fornitori, riga SICO).
 - Da fare (in futuro): tastiera del Mac per i grammi + tastierino accanto alla lista (sezione Magazzino).
 - Da fare: verificare sulla pagina vera, dopo il ricaricamento di Marco, la somma degli aperti → Claude.
 
