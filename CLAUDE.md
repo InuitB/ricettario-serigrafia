@@ -110,6 +110,18 @@ Monday ⇄ ricetta è **esplicito e memorizzato**:
 Sistema completo di magazzino inchiostri con scanner barcode, conteggio a sessione e storico datato.
 Presente **identico su desktop (`MagazzinMode`) e mobile (`MagazzinoMobile`)** — parità piena.
 
+### Primo inventario completo — 10/12/2026
+- Fatto da Marco col lettore esterno sul Mac, in circa 10 minuti («ci sono voluti 10 minuti a farlo»).
+  Chiuso (bozza vuota): 25 inchiostri nel foglio Magazzino, 54,8 kg; **AS 42 = 0 g, finito davvero**
+  (confermato da Marco). I 22 inchiostri del catalogo mai contati (es. AS 10, AS 20…) = non presenti.
+- **Inchiostri da riordinare** (lo può fare qualsiasi chat, senza aprire l'app): leggere
+  `<Apps Script URL>?action=getInventario` (JSON pubblico) + catalogo `Inchiostri` (gviz CSV);
+  da riordinare = grammi < soglia. `soglia` nel foglio è vuota → vale quella dell'app, **1000 g**
+  (impostazione `alertThreshold`, salvata solo nel browser). Gli inchiostri assenti dal Magazzino = 0 g.
+- **Da fare in futuro** (Marco, 10/12): sul Mac poter scrivere i grammi della pesata con la tastiera
+  del Mac (oggi solo tastierino su schermo); tastierino affiancato alla lista dell'inventario invece
+  di una schermata a parte. Su iPhone/iPad il tastierino su schermo va bene così.
+
 ### Scanner (`ScannerOverlay`) — 3 scopi + sottomodalità
 - **📦 Inventario**: conta in sessione. Sottomodalità **Sigillato +1kg** (scan → +1 barattolo = 1000g)
   e **⚖️ Pesa aperto** (scan → input peso lordo → netto = lordo − tara). Per lo stesso inchiostro si
