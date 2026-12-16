@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"prova-scanner","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","8765","--directory","/private/tmp/claude-501/s/125896569370/scratchpad/prova"],"port":8765}]}
