@@ -1,0 +1,55 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nomi dei colori e progetti</title>
+<style>
+:root{--m:12px;--r-in:18px;--r-out:calc(var(--r-in) + var(--m));--bg:#f7f6f3;--ink:#161616;--sub:#5c5a55;--card:#fff;--soft:#efede7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1240px;margin:0 auto;padding:36px 24px 80px}h1{font-size:34px;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}h2{font-size:22px;margin:44px 0 12px;letter-spacing:-.01em}
+.intro{max-width:70ch;margin:0;color:var(--sub)}
+.dom{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}.dom div,.come div{background:var(--card);border-radius:var(--r-out);padding:20px 22px}.dom h3,.come h3{margin:0 0 6px;font-size:17px}.dom p,.come p{margin:0 0 8px}.dom small{color:var(--sub);font-size:14px}
+.come{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input,button{font:inherit;height:44px;border-radius:999px;border:1px solid #cfccc4;background:#fff;color:var(--ink);padding:0 18px}input{flex:1 1 240px;min-width:0}button{cursor:pointer;font-size:15px}button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}:focus-visible{outline:3px solid #3255a4;outline-offset:2px}
+#n{color:var(--sub);font-size:14px;width:100%}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;align-items:start}
+article{background:var(--card);border-radius:var(--r-out);padding:var(--m)}article[hidden]{display:none}
+.sw{border-radius:var(--r-in);min-height:138px;padding:16px;display:flex;flex-direction:column}.sw strong{font-size:23px;line-height:1.15}.sw em{font-style:normal;font-size:15px}.sw i{font-style:normal;font-size:13px;margin-top:auto}
+.tx{padding:12px 4px 4px;font-size:15px}.oggi{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.pl{background:var(--soft);border-radius:999px;padding:2px 10px;font-size:13px}.pl.ok{background:#dfeedd}
+.g{margin-top:8px}.g b{font-size:13px;color:var(--sub);font-weight:600}.g p{margin:1px 0 5px}.g span{color:var(--sub)}.g small{display:block;color:var(--sub);font-size:13px;line-height:1.35}.vuoto{color:var(--sub);font-size:14px}
+@media(max-width:600px){main{padding:24px 16px 60px}h1{font-size:28px}.lista{grid-template-columns:1fr}.bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:10px 16px}.bar input{flex:0 0 200px}.bar button{flex:none}#n{width:auto;flex:none}}
+</style></head><body><main>
+<h1>Un nome giusto per 89 colori</h1>
+<p class="intro">Proposta del 28 dicembre 2026. Niente è cambiato nelle app né nel foglio. Ogni campione mostra il nome proposto in italiano, la versione inglese e il codice Pantone in piccolo.</p>
+
+<h2>Da decidere</h2>
+<div class="dom">
+<div><h3>Deciso da te</h3><p>Due nomi per colore: italiano sul sito italiano, inglese su quello inglese. Il cliente legge solo il nome. Massimo vede il codice in grande e il nome in piccolo.</p><small>28 dicembre 2026</small></div>
+<div><h3>1. Dieci nomi corretti</h3><p>Li ho ricontrollati tutti contro il colore e ne ho cambiati dieci: tre colori non tornavano, sette nomi inglesi suonavano male. Vanno bene?</p><small>Squadra: non serve per i dieci ritocchi, gli altri 79 l'hanno già avuta</small></div>
+<div><h3>2. Il blu del Risanamento 23</h3><p>Era il 286 U o l'inchiostro AS 22? Si vede solo sulla stampa. Può aspettare Bologna.</p><small>Squadra: non serve, lo sai solo tu</small></div>
+</div>
+
+<h2>I colori</h2>
+<div class="bar"><input id="q" type="search" placeholder="Cerca nome, codice, progetto" aria-label="Cerca nome, codice, progetto"><button data-b="tutti" aria-pressed="true">Tutti</button><button data-b="cornici" aria-pressed="false">Già nelle cornici</button><button data-b="stampa" aria-pressed="false">In stampa</button><button data-b="dubbi" aria-pressed="false">Da confermare</button><button data-b="sistemare" aria-pressed="false">Nome da sistemare</button><span id="n" aria-live="polite"></span></div>
+<div class="lista">
+{{CARDS}}
+</div>
+
+<h2>Cosa ho trovato</h2>
+<div class="come">
+<div><h3>I nomi «ufficiali» non lo sono</h3><p>Nell'app 571 nomi sono segnati come ufficiali, ma da nessuna parte è scritto da dove vengono. Sul sito Pantone i colori controllati di questa mazzetta hanno solo il numero.</p><p>Dei tuoi 89 colori: {{UFF}} hanno un nome «ufficiale», {{GEN}} uno generato dal computer, 16 nessuno. In {{DOPPI}} casi il nome è ripetuto su altri colori.</p></div>
+<div><h3>Il progetto che vedi oggi nell'app è finto</h3><p>Se un colore non ha un progetto, l'app ne mostra uno preso da sei nomi inventati («Brand Aurora», «Packaging Olio»…). Succede su tutti e 89: il 286 U risulta «Risanamento 23» per caso. Va tolto per primo.</p></div>
+<div><h3>I progetti veri</h3><p>{{USATI}} colori hanno almeno un progetto con la prova nel file definitivo o nel diario di stampa. Per {{NIENTE}} non ho trovato niente. «Solo prova» vuol dire mescolato per quel lavoro, ma non stampato.</p><p>Il blu 286 U è sia nei Pini sia in «Dea», come dicevi. Il nero dei Pini (2965 U) invece in «Dea» non risulta: lì il blu notte è il 2372 U.</p></div>
+<div><h3>Ricette da ricontrollare</h3><p>2418 U e 2252 U hanno la stessa identica ricetta, ma due colori diversi a schermo: una delle due è sbagliata. Il 7451 U e il 2142 U sono quasi uguali, e anche il 336 U e il 3298 U.</p></div>
+</div>
+
+<h2>Come funzionerebbe</h2>
+<div class="come">
+<div><h3>Il nome sta nel foglio</h3><p>Una colonna nuova «Nome» nel foglio delle ricette. Oggi ogni app ha la sua copia di un elenco di 1.700 nomi: due copie, due posti da correggere. Con la colonna, il nome si scrive una volta e le due app lo leggono da lì.</p></div>
+<div><h3>I progetti</h3><p>La colonna «Progetti» c'è già e accetta più progetti, separati da una virgola: «Pini, Dea». Autore e anno si scrivono una volta sola in un foglietto «Elenco progetti». Il progetto si sceglie da lì, così «Pini» non diventa anche «I Pini».</p><p>Oggi la ricerca dell'app non guarda i progetti: va aggiunto.</p></div>
+<div><h3>Nel Ricettario</h3><p>Nome nuovo sul campione e sull'etichetta, codice in piccolo, progetti veri sotto la ricetta, ricerca per progetto o autore. Un nome già usato viene rifiutato.</p></div>
+<div><h3>Nell'app del corniciaio</h3><p>Sul foglio di Massimo il codice passa in grande e il nome in piccolo: oggi è il contrario. Il codice esce dall'ordine del cliente, dove oggi compare accanto al nome. Stessi nomi, senza riscriverli. Oggi però si aggiornano solo quando apri la pagina Colori: andrebbe fatto da solo ogni giorno. I preventivi già fatti tengono il nome vecchio e il codice.</p></div>
+<div><h3>Prima di mostrarli ai clienti</h3><p>Oggi chiunque apra la pagina del Ricettario può modificare il foglio. Se i nomi arrivano al sito, prima va messo il codice di accesso già deciso a settembre. Il foglio è anche leggibile da chi ha il link: nei progetti solo opere pubblicate, mai clienti privati.</p></div>
+</div>
+</main><script>
+const A=[...document.querySelectorAll('article')],B=[...document.querySelectorAll('[data-b]')],q=document.getElementById('q'),n=document.getElementById('n');let f='tutti';
+function go(){const s=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let c=0;A.forEach(a=>{const ok=a.dataset.f.split(' ').includes(f)&&s.every(w=>a.dataset.q.includes(w));a.hidden=!ok;c+=ok});n.textContent=c+(c===1?' colore':' colori')}
+B.forEach(b=>b.onclick=()=>{f=b.dataset.b;B.forEach(x=>x.setAttribute('aria-pressed',x===b));go()});q.oninput=go;go();
+</script></body></html>

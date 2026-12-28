@@ -1,6 +1,10 @@
 # Ricettario Serigrafia — Contesto progetto per Claude Code
 
-## Adesso (10/12/2026 · chat «Ricettario: inventario inchiostri e riordino»)
+## Adesso (28/12/2026 · nomi dei colori: chat «Pantone: nomi dei colori e tag dei progetti»; inventario: chat «Ricettario: inventario inchiostri e riordino»)
+- Tocca a te, Marco: dire sì a costruire coi nomi proposti (o quali cambiare). Pagina: `progetto/nomi-colori/1 DA GUARDARE/`; elenco: `progetto/nomi-colori/9 lavoro (si può buttare)/nomi proposti.txt`. Finché non c'è il sì: niente modifiche ad app e foglio, niente commit.
+- Deciso 28/12: due nomi per colore, italiano sul sito italiano e inglese su quello inglese; mai legati a un autore o a un'opera; il cliente non vede mai il codice; Massimo vede il codice in grande e il nome in piccolo.
+- Da fare dopo il sì → Claude: colonne dei nomi nel foglio Ricette, lette dalle due app; `Progetti` con più progetti per colore; togliere il progetto finto (`index.html`, `const project = … PROJECTS[…]`); in inuit-cornici invertire codice e nome in `FoglioLavoro.tsx` e togliere il codice dall'ordine Shopify (`Corniciaio.tsx`, `coloreLabel`); poi i colori di Berton nell'app corniciaio.
+- Da fare a Bologna, con Tarque: sessioni sugli errori di formule e codici (2418 U e 2252 U hanno la stessa ricetta); blu del Risanamento 23: 286 U o AS 22.
 - Fatto 10/12: scanner, i barattoli aperti dello stesso inchiostro si sommano (commit 2f1741e, provato in copia locale, online).
 - Fatto 10/12: primo inventario completo chiuso; soglie 3 kg per AS 90/91/150 scritte e verificate nel foglio.
 - Tocca a te, Marco: decidere l'ordine Sico (stima data in chat; prezzi al litro nella nota fornitori, riga SICO).

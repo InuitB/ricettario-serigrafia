@@ -1,0 +1,89 @@
+121 U|Ginestra|Broom Flower|
+2372 U|Mirtillo|Bilberry|
+7487 U|Mela verde|Green Apple|
+7451 U|Cielo di marzo|March Sky|
+283 U|Celeste|Sky Blue|tenuto
+543 U|Carta da zucchero|Sugar Paper|
+137 U|Tuorlo|Egg Yolk|
+Black 6 U|Grafite|Graphite|
+2091 U|Iris|Iris|
+Pantone Reflex Blue U|Lapislazzuli|Lapis|
+3405 U|Menta|Mint Syrup|
+336 U|Foresta|Forest|tenuto
+2402 U|Coda di sirena|Mermaid Tail|
+2305 U|Olio nuovo|New Olive Oil|
+230 U|Petunia|Petunia|
+200 U|Fragola|Strawberry|tenuto
+250 U|Lillà|Lilac|
+2036 U|Fior di ciliegio|Cherry Blossom|
+489 U|Cipria|Blush|
+2965 U|Temporale|Thunderstorm|
+322 U|Pavone|Peacock|
+3965 U|Canarino|Canary|
+204 U|Fenicottero|Flamingo|tenuto
+183 U|Oleandro|Oleander|
+323 U|Fondale marino|Seabed|
+309 U|Ardesia|Slate|
+2132 U|Fiordaliso|Cornflower|
+2123 U|Pervinca|Periwinkle|
+2388 U|Tuta da lavoro|Boiler Suit|
+3595 U|Petalo di rosa|Rose Petal|
+330 U|Lago d'inverno|Winter Lake|
+2339 U|Pompelmo rosa|Pink Grapefruit|
+284 U|Orizzonte|Horizon|tenuto
+567 U|Edera|Ivy|
+3536 U|Tavolo da biliardo|Billiard Green|
+7606 U|Rosa antico|Old Rose|
+7546 U|Caratteri di piombo|Letterpress|
+2145 U|Genziana|Gentian|
+189 U|Zucchero filato|Candy Floss|
+5507 U|Nebbia|Fog|
+1235 U|Zafferano|Saffron|tenuto
+1905 U|Peonia|Peony|
+191 U|Anguria|Watermelon|
+1767 U|Confetto|Sugared Almond|
+2142 U|Nontiscordardimé|Forget-Me-Not|
+Pink U|Fucsia|Fuchsia|
+2356 U|Mora di gelso|Mulberry|
+286 U|Blu reale|Royal Blue|tenuto
+708 U|Begonia|Begonia|
+190 U|Rosa selvatica|Wild Rose|
+150 U|Melone|Cantaloupe|
+233 U|Buganvillea|Bougainvillea|tuo
+7489 U|Foglia di tiglio|Linden Leaf|
+329 U|Laguna|Lagoon|
+2418 U|Malachite|Malachite|
+358 U|Germoglio|New Shoots|
+7729 U|Cipresso|Cypress|
+7649 U|Vinaccia|Red Grape|
+Pantone Yellow U|Limone|Lemon|
+2416 U|Colibrì|Hummingbird|
+2266 U|Alloro|Bay Leaf|
+553 U|Rosmarino|Rosemary|
+3268 U|Turchese|Turquoise|
+225 U|Garofano|Carnation|tenuto
+218 U|Orchidea|Orchid|tenuto
+577 U|Pistacchio|Pistachio|
+3298 U|Giungla|Jungle|tenuto
+234 U|Barbabietola|Beetroot|
+1895 U|Fior di pesco|Peach Blossom|
+2023 U|Pesca noce|Nectarine|
+Orange 021 U|Mandarino|Mandarin|tuo
+327 U|Giada|Jade|tenuto
+359 U|Trifoglio|Clover|
+3517 U|Ceralacca|Sealing Wax|
+1935 U|Lampone|Raspberry|
+2252 U|Smeraldo|Emerald|
+486 U|Gambero|Shrimp|
+674 U|Malva|Mallow|
+2344 U|Corallo|Coral|
+3515 U|Prugna|Plum|
+3125 U|Pacifico|Pacific|tenuto
+2935 U|Cobalto|Cobalt|
+3955 U|Mimosa|Mimosa|
+295 U|Giacca da marinaio|Sailor's Jacket|
+354 U|Ramarro|Green Lizard|
+7499 U|Vaniglia|Vanilla|
+2130 U|Campanula|Bellflower|
+2925 U|Martin pescatore|Kingfisher|
+540 U|Mezzanotte|Midnight|tenuto
