@@ -1,1 +1,48 @@
-{"version":"0.0.1","configurations":[{"name":"prova-scanner","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","8765","--directory","/private/tmp/claude-501/s/125896569370/scratchpad/prova"],"port":8765}]}
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "prova-scanner",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--directory",
+        "/private/tmp/claude-501/s/125896569370/scratchpad/prova"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "nomi-colori",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8791",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/private/tmp/claude-501/s/415767189965/scratchpad/serve"
+      ],
+      "port": 8791
+    },
+    {
+      "name": "ricettario-inuit",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/Users/marco/Claude app/ricettario-inuit/prova/server.mjs"
+      ],
+      "port": 8792
+    },
+    {
+      "name": "ricettario-inuit-vero",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/Users/marco/Claude app/ricettario-inuit/prova/server.mjs",
+        "vero"
+      ],
+      "port": 8793
+    }
+  ]
+}

@@ -61,40 +61,9 @@ function getHexAlternative(pantoneId) {
   return { hex: null, source: null };
 }
 
-function doPost(e) {
-  try {
-    const data = JSON.parse(e.postData.contents);
-    let result;
-    switch (data.action) {
-      case 'addRicetta':              result = addRicetta(data);              break;
-      case 'editRicetta':             result = editRicetta(data);             break;
-      case 'deleteRicetta':           result = deleteRicetta(data);           break;
-      case 'addSperimentazione':      result = addSperimentazione(data);      break;
-      case 'promuoviSperimentazione': result = promuoviSperimentazione(data); break;
-      case 'togglePreferito':         result = togglePreferito(data);         break;
-      case 'toggleApprovato':         result = toggleApprovato(data);         break;
-      case 'toggleVerificato':        result = toggleVerificato(data);        break;
-      case 'aggiungiCarico':          result = aggiungiCarico(data);          break;
-      case 'registraMescola':         result = registraMescola(data);         break;
-      case 'aggiornaStock':           result = aggiornaStock(data);           break;
-      case 'mapBarcode':              result = mapBarcode(data);              break;
-      case 'saveInvDraft':            result = saveInvDraft(data);            break;
-      case 'clearInvDraft':           result = clearInvDraft();               break;
-      case 'chiudiInventario':        result = chiudiInventario(data);        break;
-      case 'azzeraMagazzino':         result = azzeraMagazzino();             break;
-      case 'salvaVerificaQC':         result = salvaVerificaQC(data);         break;
-      case 'salvaVerifica':           result = salvaVerifica(data);           break;
-      case 'backfillMondayIds':       result = backfillMondayIds(data);       break;
-      default: result = { error: 'Azione sconosciuta: ' + data.action };
-    }
-    return ContentService
-      .createTextOutput(JSON.stringify(result || { ok: true }))
-      .setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService
-      .createTextOutput(JSON.stringify({ error: err.message }))
-      .setMimeType(ContentService.MimeType.JSON);
-  }
+// SOLA LETTURA: nessuna modifica passa più da qui. Le letture (doGet) restano.
+function doPost() {
+  return jsonResp({ error: 'Ricettario in sola lettura: modifica non salvata' });
 }
 
 function jsonResp(obj) {

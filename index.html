@@ -158,7 +158,14 @@ function saveVerificaQC(pid, obj){
   if(window._bumpData) window._bumpData();
 }
 
+function avvisoSolaLettura() {
+  if (Date.now() - (window._avvisoLettura||0) < 4000) return;
+  window._avvisoLettura = Date.now();
+  alert('Questo ricettario è in sola lettura: la modifica non è stata salvata.');
+}
 async function postGAS(payload) {
+  if (!['saveInvDraft','clearInvDraft'].includes(payload.action)) avvisoSolaLettura();
+  throw new Error('Ricettario in sola lettura: modifica non salvata');
   const resp = await fetch(SCRIPT_URL, {
     method: 'POST',
     headers: {'Content-Type': 'text/plain'},
@@ -358,6 +365,7 @@ async function loadApprovati() {
 }
 
 function toggleApprovato(code) {
+  return avvisoSolaLettura();
   if (approvedSet.has(code)) approvedSet.delete(code);
   else approvedSet.add(code);
   window._bumpData?.();
@@ -380,6 +388,7 @@ async function loadVerificati() {
 }
 
 function toggleVerificato(code) {
+  return avvisoSolaLettura();
   if (verificatoSet.has(code)) verificatoSet.delete(code);
   else verificatoSet.add(code);
   window._bumpData?.();
@@ -391,6 +400,7 @@ function toggleVerificato(code) {
 }
 
 function toggleFavorito(code) {
+  return avvisoSolaLettura();
   if (favoritiSet.has(code)) favoritiSet.delete(code);
   else favoritiSet.add(code);
   window._bumpData?.();
@@ -6448,7 +6458,7 @@ function TransferPanel(){
     try{localStorage.setItem('tx_state',JSON.stringify(n));}catch(e){}
     if(TX_VERIFICA_KEYS.has(key)){
       const st=n[id]||{};
-      fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'salvaVerifica',formula_id:id,barattolo:!!st.barattolo,codice:!!st.codice,copertura:!!st.copertura,hex:!!st.hex})}).catch(()=>{});
+      
     }
     return n;
   });
@@ -6463,7 +6473,7 @@ function TransferPanel(){
         // Sync retroattivo: spunte presenti solo in localStorage → le mando a Sheets
         for(const[id,st]of Object.entries(localState)){
           if(!sheetsIds.has(String(id))&&(st.barattolo||st.codice||st.copertura||st.hex)){
-            fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'salvaVerifica',formula_id:Number(id),barattolo:!!st.barattolo,codice:!!st.codice,copertura:!!st.copertura,hex:!!st.hex})}).catch(()=>{});
+            
           }
         }
         // Merge Sheets → txState
