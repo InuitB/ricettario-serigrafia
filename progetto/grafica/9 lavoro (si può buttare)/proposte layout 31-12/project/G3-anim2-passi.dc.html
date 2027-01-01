@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>2 · Fotogrammi</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:Nebulica;src:url(/_blob/d925e104ab3a65eed60fd5d2752c529e);font-weight:700}
+@font-face{font-family:Nebulica;src:url(/_blob/98d1f07a6b6a417351842d888de68aff);font-weight:400}
+:root{--dentro:22px;--gap:14px;--fuori:calc(var(--dentro) + var(--gap));--foglio:calc(28px + 22px);--lato:calc(24px + var(--gap));--pill:999px;--rilievo:0 0 0 1px rgba(20,20,20,.12),0 1px 1px 1px rgba(20,20,20,.07),0 3px 8px -1px rgba(20,20,20,.12)}
+body{margin:0}
+button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.p{transition:transform .58s cubic-bezier(.18,1.9,.35,1)}
+.p:active{transform:scale(.965);transition:transform .12s cubic-bezier(.3,0,.35,1)}
+.seg{transition:transform .42s cubic-bezier(.22,1.6,.36,1)}
+.s{scrollbar-width:none}.s::-webkit-scrollbar{display:none}
+input::placeholder{color:#63625D}
+@media (prefers-reduced-motion:reduce){.p,.seg{transition:none}}
+</style>
+</helmet>
+<div style="width: 1500px; height: 874px; box-sizing: border-box; position: relative; overflow: hidden; background: #F2F2F0; color: #141414; font-family: Nebulica, 'Space Grotesk', system-ui, sans-serif; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0; -webkit-font-smoothing: antialiased">
+<div style="padding: 0 0 0 8px; display: flex; flex-direction: column; gap: 14px"><h1 style="margin: 0; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em">2 · Si sfila dal mazzo e si apre</h1><p style="margin: 0; font-size: 24px; line-height: 1.35">Prima il mazzo scende e la card resta libera, intera. Poi si apre.<br><b>Le altre card:</b> si raccolgono in un mazzetto in fondo allo schermo, poi escono in basso.</p><img src="/_blob/a80b28034dac352d7593da44f67d0ebc" alt="Cinque momenti dell’animazione, da sinistra a destra" style="display: block; width: 1500px; height: 646px; margin-top: 14px; margin-left: -8px"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1500,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

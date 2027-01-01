@@ -1,0 +1,809 @@
+[
+ {
+  "n": 89,
+  "impronta": "f7d79930780f6c497ba87feeb6fa509a",
+  "righe": [
+   {
+    "id": "025d0d1f-5def-4cc8-896d-3dc76dd5e5a6",
+    "hex": "#aa4c7d",
+    "nome": "Deep Violet",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "234 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "08bf29c2-9f7d-4619-b19b-463caab010a4",
+    "hex": "#FE87A3",
+    "nome": "Raspberry",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "190 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "094ab990-2390-4595-a361-efd160f6d0e8",
+    "hex": "#554E80",
+    "nome": "Deep Cobalt",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2372 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "0c4a48d7-3b9c-4533-b53d-51b10a95399b",
+    "hex": "#7AB1E8",
+    "nome": "Horizon Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "284 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "0f24bb83-08e7-4168-aa23-16865e970399",
+    "hex": "#375172",
+    "nome": "Dark Sapphire",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "295 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "15d8e8b3-017b-4252-986b-4968ac9f54d4",
+    "hex": "#67707A",
+    "nome": "Deep Mist Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7546 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "22b73a55-1a8e-4d87-bdac-c1c16d19a4c7",
+    "hex": "#00A08C",
+    "nome": "2402 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2402 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "26305861-37b6-4f1e-84bb-e96d71119504",
+    "hex": "#BD4F5C",
+    "nome": "Strawberry",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "200 U",
+    "famiglia_colore": "rosso"
+   },
+   {
+    "id": "2e25f986-1c75-4069-b77f-c7b66b96f8d2",
+    "hex": "#faeb37",
+    "nome": "Chrome Yellow",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3955 U",
+    "famiglia_colore": "giallo"
+   },
+   {
+    "id": "2e334641-0841-4f23-88e4-330bebf1fa72",
+    "hex": "#4A635D",
+    "nome": "Fern Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "567 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "30060736-7258-46fb-bfc2-2964f15abedb",
+    "hex": "#8AB3E8",
+    "nome": "2142 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2142 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "306e1f4a-b5dd-485b-bb79-bb71dbe78bd0",
+    "hex": "#4097DB",
+    "nome": "Deep Aqua",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2925 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "34396387-f8d7-40db-a415-af3b27157574",
+    "hex": "#96A9A7",
+    "nome": "Dusty Gray Teal",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "5507 U",
+    "famiglia_colore": "neutro"
+   },
+   {
+    "id": "34542cc0-9a2b-436e-bde8-d0bf2ce88387",
+    "hex": "#00abc2",
+    "nome": "Pacific",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "3125 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "3488eaa6-21f9-4742-912b-79b668de1dbb",
+    "hex": "#7AAB6D",
+    "nome": "Soft Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7489 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "3939e8cb-0d8d-42a1-82f0-dd029d995566",
+    "hex": "#F6B4CE",
+    "nome": "3595 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3595 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "3b0b284d-f7e3-453e-8209-37f716d40d4c",
+    "hex": "#5b7855",
+    "nome": "2266 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2266 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "4086f6fb-0995-4304-8870-d88b0966b77b",
+    "hex": "#79ABD2",
+    "nome": "Pale Steel",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "543 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "468fa5e8-b39c-4813-bbc4-d99c064715d0",
+    "hex": "#4C4E56",
+    "nome": "Black 6 U",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "Black 6 U",
+    "famiglia_colore": "nero"
+   },
+   {
+    "id": "4704e8b3-5938-4802-bfcd-bcdb93c512b8",
+    "hex": "#F87089",
+    "nome": "Deep Rose",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "191 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "4779d7db-ce11-4a83-8724-22d82e7b7fdf",
+    "hex": "#D1428D",
+    "nome": "Pink U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "Pink U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "4800f959-cab0-46fe-8c53-5998e7792bbd",
+    "hex": "#387469",
+    "nome": "Jungle",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3298 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "4e0db39e-a48f-4471-842d-51f920d58ade",
+    "hex": "#f08d80",
+    "nome": "Blush Red",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "486 U",
+    "famiglia_colore": "rosso"
+   },
+   {
+    "id": "4ed59fcb-5914-48c5-a2f0-1d0bcbbfa6f8",
+    "hex": "#FF6C2F",
+    "nome": "Orange 021 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "Orange 021 U",
+    "famiglia_colore": "arancio"
+   },
+   {
+    "id": "56954fac-ceab-43eb-889b-aaf451ed4f9a",
+    "hex": "#EEBAE9",
+    "nome": "Misty Mauve",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "250 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "56b824a9-ba6f-4359-ad1b-e34440fa60cf",
+    "hex": "#7dcc77",
+    "nome": "Light Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "359 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "5aea1715-9e4f-483e-817d-e6a20b9a33bf",
+    "hex": "#00a95c",
+    "nome": "Bright Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "354 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "5c927752-e50e-4cbd-942d-676b3c5546a8",
+    "hex": "#28b29a",
+    "nome": "Vivid Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3268 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "634407af-f3eb-41f4-9c6e-2b088dee22a2",
+    "hex": "#3F5864",
+    "nome": "Dark Teal",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "309 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "64a9b85d-899a-4c91-8641-f5bc8737e0a3",
+    "hex": "#FEB2E0",
+    "nome": "Thistle",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "230 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "6622f1ae-e959-4f7f-91d5-1ba9639e49e6",
+    "hex": "#2F6165",
+    "nome": "Jungle Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "323 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "6701d9db-11e9-465a-b104-85dc42446064",
+    "hex": "#cd72a1",
+    "nome": "Soft Magenta",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "674 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "683d4583-cdc3-49dd-99fa-9d59c02463b5",
+    "hex": "#3F5EA9",
+    "nome": "2388 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2388 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "69544f5a-7be3-4563-8b0c-6616d6041969",
+    "hex": "#1b5faa",
+    "nome": "Dark Azure",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2935 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "6c820f80-3c9f-4072-9a48-3e7a1554f7b6",
+    "hex": "#93b479",
+    "nome": "Pale Herb",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "577 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "731d8c63-2b2b-4f2b-b676-190d57b79bcc",
+    "hex": "#F5C7B8",
+    "nome": "Rose Cream",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "489 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "7a8b9345-33fc-4408-b213-03854e90039c",
+    "hex": "#FF8DA3",
+    "nome": "Hot Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "183 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "7c2f60d8-645d-4082-8d3c-f9dbc77ea290",
+    "hex": "#2E7572",
+    "nome": "Pine Teal",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "329 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "7ce49289-eeeb-4a42-a8dd-48df04bc87a9",
+    "hex": "#00B27A",
+    "nome": "Vivid Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3405 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "7f996f8d-bdbe-4053-8b4f-8cabb32b9553",
+    "hex": "#EE8576",
+    "nome": "Red",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2344 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "800c0287-7f19-44ff-ac09-98332285df5d",
+    "hex": "#3255A4",
+    "nome": "Royal Blue",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "286 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "8096b43b-e96c-4d81-8642-e5e8bb13e1ed",
+    "hex": "#EE82A4",
+    "nome": "Flamingo Rose",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "204 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "81075298-5f4e-4ba6-aae0-e1c80339fba2",
+    "hex": "#FFAE3B",
+    "nome": "Saffron Yellow",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "1235 U",
+    "famiglia_colore": "arancio"
+   },
+   {
+    "id": "894af7f9-da6d-4981-a209-4153e94c6897",
+    "hex": "#167378",
+    "nome": "Dark Cyan",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "322 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "8b8c0ba6-52f5-4356-8ccc-d97aa35bb367",
+    "hex": "#ff9f37",
+    "nome": "Tiger Orange",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "137 U",
+    "famiglia_colore": "arancio"
+   },
+   {
+    "id": "8d690d32-5fb2-4380-b5b9-7382c1895860",
+    "hex": "#97d88a",
+    "nome": "Yellow Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "358 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "91511266-8903-4857-8f28-e81c0d2e044d",
+    "hex": "#446463",
+    "nome": "Dark Pine",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "330 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "92039a81-dd0c-49b9-8cb6-771bda285fd2",
+    "hex": "#9BC7EE",
+    "nome": "Sky Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "283 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "9242b71e-42f9-4a35-ab96-f846f8ec69e2",
+    "hex": "#ff9c81",
+    "nome": "Vivid Vermilion",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2023 U",
+    "famiglia_colore": "arancio"
+   },
+   {
+    "id": "95045ff0-fecb-42f6-9dc7-279f01051e87",
+    "hex": "#BB3D43",
+    "nome": "Lime Yellow",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3517 U",
+    "famiglia_colore": "rosso"
+   },
+   {
+    "id": "9a1fd2b9-d7eb-4da5-ba37-da012cbab543",
+    "hex": "#DEA09A",
+    "nome": "Red",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7606 U",
+    "famiglia_colore": "rosso"
+   },
+   {
+    "id": "9ceb270c-9a10-4d7f-aafa-aa4873292095",
+    "hex": "#3A7267",
+    "nome": "Forest Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "336 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "9f942ddd-fcc1-415e-84cb-200434e3374b",
+    "hex": "#8FDE78",
+    "nome": "Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7487 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "a40f818b-09a8-43fc-a963-aea775c4c226",
+    "hex": "#9BA747",
+    "nome": "Golden Harvest",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2305 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "a734f4b1-5788-4941-9879-123b787b8864",
+    "hex": "#ef84b9",
+    "nome": "Orchid",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "218 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "a95f11a1-0430-4f22-ba98-dee61f151bb1",
+    "hex": "#1db181",
+    "nome": "2416 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2416 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "aaa8d656-4f44-4bc7-aaa6-624a5bb0b79e",
+    "hex": "#00aa63",
+    "nome": "2252 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2252 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "aba55caf-ea01-4599-a060-5fca409acf25",
+    "hex": "#FFE809",
+    "nome": "Pantone Yellow U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "Pantone Yellow U",
+    "famiglia_colore": "giallo"
+   },
+   {
+    "id": "b10428f2-4945-4df9-a442-f7ceb2a0a42c",
+    "hex": "#c94c63",
+    "nome": "Red",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "1935 U",
+    "famiglia_colore": "rosso"
+   },
+   {
+    "id": "b1b8adac-1531-447b-8681-97510371de9a",
+    "hex": "#486f67",
+    "nome": "Dark Slate Green",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7729 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "b34b3aca-8bba-4df9-914b-31342ea43496",
+    "hex": "#677BCF",
+    "nome": "Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2130 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "b6469395-cf5c-456d-9947-888a1acee328",
+    "hex": "#778BD9",
+    "nome": "Blue",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "2123 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "b9377738-3970-494a-8f31-4fed9acbb86f",
+    "hex": "#FE99A8",
+    "nome": "Light Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "708 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "bc76debc-8690-48f0-a675-73ba928b51b7",
+    "hex": "#7C4070",
+    "nome": "Deep Magenta",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2356 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "bee2d5ec-e81a-41f2-aa51-c082caea65b9",
+    "hex": "#3F526F",
+    "nome": "Dark Midnight",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "540 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "c3f5e966-f307-4abb-8c03-c2a80b433349",
+    "hex": "#674DA1",
+    "nome": "Indigo",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2091 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "c8515735-32a1-4b8a-a33c-af93ef02d232",
+    "hex": "#FFABC2",
+    "nome": "Candy Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "189 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "cb35519d-2452-40fa-8af3-eabd1978a2cb",
+    "hex": "#39499C",
+    "nome": "Pantone Reflex Blue U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "Pantone Reflex Blue U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "cf894dab-20a0-4c19-9d62-1c95e8743a50",
+    "hex": "#3D5265",
+    "nome": "Dark Mist Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2965 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "d04eb755-8c16-493f-b49a-4afe87dfda00",
+    "hex": "#F7D54A",
+    "nome": "Straw",
+    "attivo": true,
+    "ufficiale": true,
+    "codice_pantone": "121 U",
+    "famiglia_colore": "giallo"
+   },
+   {
+    "id": "d4ddc043-35bd-4b6c-9cfd-331411ee547b",
+    "hex": "#536DC4",
+    "nome": "Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2132 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "d5f4340c-79fd-4183-9078-8a9ef2bf1c10",
+    "hex": "#5a685d",
+    "nome": "Dark Sea",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "553 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "d600b390-fa7d-4323-80ab-90124faf80cc",
+    "hex": "#008f85",
+    "nome": "Jade",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "327 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "d9411fe5-6253-4f42-921c-d7623fe607ba",
+    "hex": "#FFC4DC",
+    "nome": "Pale Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2036 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "e0bafe68-c68a-4f4f-bd2f-4a5fb239f689",
+    "hex": "#436CAE",
+    "nome": "2145 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2145 U",
+    "famiglia_colore": "blu"
+   },
+   {
+    "id": "e2af9a02-bada-4c02-889e-2fe05d36d3a0",
+    "hex": "#00875F",
+    "nome": "3536 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3536 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "e2d9ea7b-6bb5-4d71-9116-bf7f357c4dbf",
+    "hex": "#feb3cd",
+    "nome": "Light Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "1895 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "ea2c0b12-0314-460d-aad2-37f571364f85",
+    "hex": "#F1918E",
+    "nome": "Vivid Red",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2339 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "ea81361c-ba1d-4e28-a83f-ed3fe862b82c",
+    "hex": "#ea60a7",
+    "nome": "Carnation Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "225 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "ea9700f0-e4e6-4e43-8fc9-807ea1a43eab",
+    "hex": "#88B3EA",
+    "nome": "Sky Blue",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7451 U",
+    "famiglia_colore": "azzurro"
+   },
+   {
+    "id": "ecfca5ec-0c58-4501-a788-0bc26bacd170",
+    "hex": "#935379",
+    "nome": "Soft Rose",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7649 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "ee021674-25f0-402d-8fff-7acd4b43a07f",
+    "hex": "#6D457C",
+    "nome": "3515 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3515 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "f12b700c-7d44-4db3-a648-24cbcb449cf3",
+    "hex": "#008759",
+    "nome": "2418 U",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "2418 U",
+    "famiglia_colore": "verde"
+   },
+   {
+    "id": "f2997bdd-79d5-4bf5-a3f5-138fd1348fa8",
+    "hex": "#FAEDBC",
+    "nome": "Pale Amber",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "7499 U",
+    "famiglia_colore": "beige"
+   },
+   {
+    "id": "f7e84308-4137-4717-bed7-65f4cfff757a",
+    "hex": "#C84687",
+    "nome": "Violet Rose",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "233 U",
+    "famiglia_colore": "viola"
+   },
+   {
+    "id": "f7fc8571-7d8a-4076-8148-d807b974eba6",
+    "hex": "#FFBAC9",
+    "nome": "Pale Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "1767 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "f90c4273-5a7b-4ec7-bbe0-555797687791",
+    "hex": "#FD9CBA",
+    "nome": "Light Pink",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "1905 U",
+    "famiglia_colore": "rosa"
+   },
+   {
+    "id": "fb0256f7-de69-4522-959e-5f088ebe6b56",
+    "hex": "#FF9955",
+    "nome": "Sandy Beach",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "150 U",
+    "famiglia_colore": "arancio"
+   },
+   {
+    "id": "fe4a133d-4712-4f6f-ae57-71b24d4940c8",
+    "hex": "#F8E815",
+    "nome": "Vivid Yellow",
+    "attivo": true,
+    "ufficiale": false,
+    "codice_pantone": "3965 U",
+    "famiglia_colore": "giallo"
+   }
+  ]
+ }
+]

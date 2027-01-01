@@ -1,0 +1,767 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T00:10:00Z"
+ },
+ "title": "Ricettario: proposte di layout",
+ "launch": {
+  "view": "canvas",
+  "page": "retro"
+ },
+ "pages": [
+  {
+   "id": "retro",
+   "name": "Retro completo"
+  },
+  {
+   "id": "gira",
+   "name": "Card che si gira"
+  },
+  {
+   "id": "sfila",
+   "name": "Si sfila storta"
+  },
+  {
+   "id": "carta",
+   "name": "Cartoncini"
+  },
+  {
+   "id": "scorri",
+   "name": "Scorrimento"
+  },
+  {
+   "id": "anim",
+   "name": "Animazioni"
+  },
+  {
+   "id": "ombre",
+   "name": "Ombre"
+  },
+  {
+   "id": "giro2",
+   "name": "Secondo giro"
+  },
+  {
+   "id": "tel",
+   "name": "Telefono"
+  },
+  {
+   "id": "mac",
+   "name": "Computer"
+  }
+ ],
+ "boards": {
+  "Ora-a.dc.html": {
+   "x": 0,
+   "y": -1240,
+   "w": 402,
+   "h": 874,
+   "title": "Ora · Ricette",
+   "page": "tel",
+   "is_interactive": false,
+   "radius": 50
+  },
+  "Ora-e.dc.html": {
+   "x": 482,
+   "y": -1240,
+   "w": 402,
+   "h": 874,
+   "title": "Ora · Scheda",
+   "page": "tel",
+   "is_interactive": false,
+   "radius": 50
+  },
+  "Ora-c.dc.html": {
+   "x": 964,
+   "y": -1240,
+   "w": 402,
+   "h": 874,
+   "title": "Ora · Magazzino",
+   "page": "tel",
+   "is_interactive": false,
+   "radius": 50
+  },
+  "Ora-d.dc.html": {
+   "x": 1446,
+   "y": -1240,
+   "w": 402,
+   "h": 874,
+   "title": "Ora · Nuova ricetta",
+   "page": "tel",
+   "is_interactive": false,
+   "radius": 50
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "A · Ricette",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "A2-scheda.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "A · Scheda",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "A3-magazzino.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "A · Magazzino",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "A4-nuova.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "A · Nuova ricetta",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "A5-computer.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 800,
+   "title": "A · Computer",
+   "page": "mac",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "B1-ricette.dc.html": {
+   "x": 0,
+   "y": 1240,
+   "w": 402,
+   "h": 874,
+   "title": "B · Ricette",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "B2-scheda.dc.html": {
+   "x": 482,
+   "y": 1240,
+   "w": 402,
+   "h": 874,
+   "title": "B · Scheda",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "B3-magazzino.dc.html": {
+   "x": 964,
+   "y": 1240,
+   "w": 402,
+   "h": 874,
+   "title": "B · Magazzino",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "B4-nuova.dc.html": {
+   "x": 1446,
+   "y": 1240,
+   "w": 402,
+   "h": 874,
+   "title": "B · Nuova ricetta",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "B5-computer.dc.html": {
+   "x": 0,
+   "y": 920,
+   "w": 1280,
+   "h": 800,
+   "title": "B · Computer",
+   "page": "mac",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "C1-ricette.dc.html": {
+   "x": 0,
+   "y": 2480,
+   "w": 402,
+   "h": 874,
+   "title": "C · Ricette",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "C2-scheda.dc.html": {
+   "x": 482,
+   "y": 2480,
+   "w": 402,
+   "h": 874,
+   "title": "C · Scheda, si pesa",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "C3-magazzino.dc.html": {
+   "x": 964,
+   "y": 2480,
+   "w": 402,
+   "h": 874,
+   "title": "C · Magazzino",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "C4-nuova.dc.html": {
+   "x": 1446,
+   "y": 2480,
+   "w": 402,
+   "h": 874,
+   "title": "C · Nuova ricetta",
+   "page": "tel",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "C5-computer.dc.html": {
+   "x": 0,
+   "y": 1840,
+   "w": 1280,
+   "h": 800,
+   "title": "C · Computer",
+   "page": "mac",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "G2-prova.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Tocca una card",
+   "page": "giro2",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G2-scheda.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Scheda A, ombra colorata",
+   "page": "giro2",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G2-righello.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "3 · Altra quantità",
+   "page": "giro2",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-anim1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Il mazzo si divide (quella di ora)",
+   "page": "anim",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-anim1-passi.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 1500,
+   "h": 874,
+   "title": "1 · Fotogrammi",
+   "page": "anim"
+  },
+  "G3-anim2.dc.html": {
+   "x": 0,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Si sfila dal mazzo e si apre",
+   "page": "anim",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-anim2-passi.dc.html": {
+   "x": 482,
+   "y": 1000,
+   "w": 1500,
+   "h": 874,
+   "title": "2 · Fotogrammi",
+   "page": "anim"
+  },
+  "G3-anim3.dc.html": {
+   "x": 0,
+   "y": 2000,
+   "w": 402,
+   "h": 874,
+   "title": "3 · Viene avanti",
+   "page": "anim",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-anim3-passi.dc.html": {
+   "x": 482,
+   "y": 2000,
+   "w": 1500,
+   "h": 874,
+   "title": "3 · Fotogrammi",
+   "page": "anim"
+  },
+  "G3-anim4.dc.html": {
+   "x": 0,
+   "y": 3000,
+   "w": 402,
+   "h": 874,
+   "title": "4 · Il mazzo si chiude dietro",
+   "page": "anim",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-anim4-passi.dc.html": {
+   "x": 482,
+   "y": 3000,
+   "w": 1500,
+   "h": 874,
+   "title": "4 · Fotogrammi",
+   "page": "anim"
+  },
+  "G3-ombraA-blu.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "A · come nell’app originale",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraA-giallo.dc.html": {
+   "x": 0,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "A · come nell’app originale",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraB-blu.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "B · alone attorno alla scheda",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraB-giallo.dc.html": {
+   "x": 482,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "B · alone attorno alla scheda",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraC-blu.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "C · fondo tinto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraC-giallo.dc.html": {
+   "x": 964,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "C · fondo tinto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraD-blu.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "D · luce dall’alto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraD-giallo.dc.html": {
+   "x": 1446,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "D · luce dall’alto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraE-blu.dc.html": {
+   "x": 1928,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "E · ombra solo sotto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G3-ombraE-giallo.dc.html": {
+   "x": 1928,
+   "y": 1000,
+   "w": 402,
+   "h": 874,
+   "title": "E · ombra solo sotto",
+   "page": "ombre",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Come ora",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri2.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Mazzetto in cima",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri3.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "3 · Fisarmonica",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri4.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "4 · Una in primo piano",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri5.dc.html": {
+   "x": 1928,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "5 · Ruota",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri6.dc.html": {
+   "x": 2410,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "6 · Più corri, più si stringono",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri7.dc.html": {
+   "x": 2892,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "7 · Indice dei colori",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G4-scorri8.dc.html": {
+   "x": 3374,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "8 · 6 e 7 insieme: si stringe in corsa, striscia a lato",
+   "page": "scorri",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G5-carta1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Sotto il dito",
+   "page": "carta",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G5-carta2.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Mazzo vissuto",
+   "page": "carta",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G5-carta3.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "3 · A onda",
+   "page": "carta",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G5-carta4.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "4 · Mazzo vissuto + proposta 8",
+   "page": "carta",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G6-giro1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Mazzetto, formula subito",
+   "page": "sfila",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G6-giro2.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Mazzetto, formula dopo",
+   "page": "sfila",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G6-giro3.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "3 · Una in primo piano, formula subito",
+   "page": "sfila",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G6-giro4.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "4 · Una in primo piano, formula dopo",
+   "page": "sfila",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G7-gira1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Mazzetto, retro magazzino",
+   "page": "gira",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G7-gira2.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Mazzetto, retro colore",
+   "page": "gira",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G7-gira3.dc.html": {
+   "x": 964,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "3 · Una in primo piano, retro magazzino",
+   "page": "gira",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G7-gira4.dc.html": {
+   "x": 1446,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "4 · Una in primo piano, retro colore",
+   "page": "gira",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G8-retro1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "1 · Mazzetto",
+   "page": "retro",
+   "is_interactive": true,
+   "radius": 50
+  },
+  "G8-retro2.dc.html": {
+   "x": 482,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "2 · Una in primo piano",
+   "page": "retro",
+   "is_interactive": true,
+   "radius": 50
+  }
+ },
+ "order": [
+  "Ora-a.dc.html",
+  "Ora-e.dc.html",
+  "Ora-c.dc.html",
+  "Ora-d.dc.html",
+  "Main.dc.html",
+  "A2-scheda.dc.html",
+  "A3-magazzino.dc.html",
+  "A4-nuova.dc.html",
+  "A5-computer.dc.html",
+  "B1-ricette.dc.html",
+  "B2-scheda.dc.html",
+  "B3-magazzino.dc.html",
+  "B4-nuova.dc.html",
+  "B5-computer.dc.html",
+  "C1-ricette.dc.html",
+  "C2-scheda.dc.html",
+  "C3-magazzino.dc.html",
+  "C4-nuova.dc.html",
+  "C5-computer.dc.html",
+  "G2-prova.dc.html",
+  "G2-scheda.dc.html",
+  "G2-righello.dc.html",
+  "G3-anim1.dc.html",
+  "G3-anim1-passi.dc.html",
+  "G3-anim2.dc.html",
+  "G3-anim2-passi.dc.html",
+  "G3-anim3.dc.html",
+  "G3-anim3-passi.dc.html",
+  "G3-anim4.dc.html",
+  "G3-anim4-passi.dc.html",
+  "G3-ombraA-blu.dc.html",
+  "G3-ombraA-giallo.dc.html",
+  "G3-ombraB-blu.dc.html",
+  "G3-ombraB-giallo.dc.html",
+  "G3-ombraC-blu.dc.html",
+  "G3-ombraC-giallo.dc.html",
+  "G3-ombraD-blu.dc.html",
+  "G3-ombraD-giallo.dc.html",
+  "G3-ombraE-blu.dc.html",
+  "G3-ombraE-giallo.dc.html",
+  "G4-scorri1.dc.html",
+  "G4-scorri2.dc.html",
+  "G4-scorri3.dc.html",
+  "G4-scorri4.dc.html",
+  "G4-scorri5.dc.html",
+  "G4-scorri6.dc.html",
+  "G4-scorri7.dc.html",
+  "G4-scorri8.dc.html",
+  "G5-carta1.dc.html",
+  "G5-carta2.dc.html",
+  "G5-carta3.dc.html",
+  "G5-carta4.dc.html",
+  "G6-giro1.dc.html",
+  "G6-giro2.dc.html",
+  "G6-giro3.dc.html",
+  "G6-giro4.dc.html",
+  "G7-gira1.dc.html",
+  "G7-gira2.dc.html",
+  "G7-gira3.dc.html",
+  "G7-gira4.dc.html",
+  "G8-retro1.dc.html",
+  "G8-retro2.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -1480,
+   "text": "Ora",
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "tel"
+  },
+  "tA": {
+   "x": 0,
+   "y": -240,
+   "text": "A · Pila",
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "tel"
+  },
+  "tB": {
+   "x": 0,
+   "y": 1000,
+   "text": "B · Elenco",
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "tel"
+  },
+  "tC": {
+   "x": 0,
+   "y": 2240,
+   "text": "C · Vetrina",
+   "kind": "title1",
+   "maxW": 1840,
+   "page": "tel"
+  }
+ },
+ "designSystems": []
+}

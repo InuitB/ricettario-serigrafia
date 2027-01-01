@@ -1,0 +1,44 @@
+import {spawn} from 'node:child_process';import fs from 'node:fs';
+const S='/private/tmp/claude-501/s/415767189965/scratchpad/',MODO=+process.argv[2],ALT=+process.argv[3],APRE=ALT<800?3:MODO===2?2:4,PO=9440+MODO+(ALT>800?0:10);
+const c=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--allow-file-access-from-files','--remote-debugging-port='+PO,'--user-data-dir='+S+'cpG'+PO,'--hide-scrollbars','--window-size=1700,980','about:blank'],{stdio:'ignore'});
+const A=ms=>new Promise(r=>setTimeout(r,ms));let t;for(let i=0;i<125&&!t;i++){await A(160);try{t=(await(await fetch(`http://127.0.0.1:${PO}/json`)).json()).find(x=>x.type==='page')}catch{}}
+const w=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>w.onopen=r);let id=0;const M={};w.onmessage=e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')console.log('ERR',m.params.exceptionDetails.exception?.description);if(m.id)M[m.id](m)};
+const s=(method,params={})=>new Promise(r=>{M[++id]=r;w.send(JSON.stringify({id,method,params}))});
+const ev=async x=>{const r=(await s('Runtime.evaluate',{expression:'(async()=>{'+x+'})()',awaitPromise:true,returnByValue:true})).result;return r.exceptionDetails?r.exceptionDetails.exception.description:JSON.stringify(r.result.value)};
+const foto=async n=>{const r=await s('Page.captureScreenshot',{format:'jpeg',quality:80,clip:{x:0,y:0,width:402,height:812,scale:1}});fs.writeFileSync(n+'.jpg',Buffer.from(r.result.data,'base64'))};
+const mouse=(type,x,y)=>s('Input.dispatchMouseEvent',{type,x,y,button:'left',buttons:type==='mouseReleased'?0:1,clickCount:1});
+
+await s('Runtime.enable');await s('Emulation.setDeviceMetricsOverride',{width:402,height:ALT,deviceScaleFactor:1,mobile:true});await s('Emulation.setTouchEmulationEnabled',{enabled:true});
+await s('Page.navigate',{url:'http://127.0.0.1:8767/'});await A(900);await ev(`localStorage.setItem('ricettario-prova-opz',JSON.stringify({mazzo:${MODO},apre:${APRE}}))`);await s('Page.reload');await A(1200);
+await ev(`window.X=n=>document.querySelector('.tel [data-x='+n+']');window.QS=()=>[...X('hero').querySelectorAll('.q')];window.PR=()=>document.querySelector('.tel')._prova`);
+const tocca=(type,x,y)=>s('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x,y}]});
+const trascina=async(x,y,x2,y2,ms=260,meta)=>{await tocca('touchStart',x,y);const n=Math.round(ms/16);for(let i=1;i<=n;i++){await tocca('touchMove',x+(x2-x)*i/n,y+(y2-y)*i/n);await A(14)}if(meta)await meta();await tocca('touchEnd')};
+const tap=async(x,y)=>{await tocca('touchStart',x,y);await A(30);await tocca('touchEnd')};
+const st=async()=>JSON.parse(await ev(`const p=PR();return {cur:p.stato().cur,ang:Math.round(p.giro()[0]),pan:X('pan').offsetHeight,g:QS()[3].textContent,exp:QS()[3].getAttribute('aria-expanded'),dose:X('hero').querySelector('[data-i=g]').textContent,th:X('th').style.transform,scroll:X('wrap').scrollTop}`));
+const c5=async e=>JSON.parse(await ev(`const r=${e}.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]`));
+const V=[];const vedi=(n,ok,x)=>V.push((ok?'ok  ':'NO  ')+n+(ok?'':' '+JSON.stringify(x)));
+const apri=async(c='286')=>{await ev(`PR().apri('${c}')`);await A(1500)};let z;
+const film=(ms,cosa)=>ev(`return await new Promise(r=>{const a=[],t0=performance.now();const f=t=>{a.push([Math.round(t-t0),${cosa}]);t-t0<${ms}?requestAnimationFrame(f):r(a)};requestAnimationFrame(f)})`).then(JSON.parse);
+const passi=a=>{const v=a.map(x=>x[1]);let salto=0,tot=Math.abs(v.at(-1)-v[0])||1;for(let i=1;i<v.length;i++)salto=Math.max(salto,Math.abs(v[i]-v[i-1]));return {n:new Set(v.map(x=>x.toFixed(2))).size,salto:+(salto/tot).toFixed(2),da:v[0],a:v.at(-1),fps:Math.round(1000*(a.length-1)/(a.at(-1)[0]-a[0][0]))}};
+await apri();const q=[];for(let i=0;i<4;i++)q.push(await c5(`QS()[${i}]`));let r,f;
+const P='X("pan").offsetHeight',D1='parseFloat(X("hero").querySelector("[data-i=g]").textContent.replace(",","."))';
+f=film(800,P);await tap(...q[3]);r=passi(await f);vedi('righello si apre fluido '+JSON.stringify(r),r.n>10&&r.salto<.25&&r.a>140,r);
+f=film(800,P);await tap(...q[3]);r=passi(await f);vedi('si chiude fluido '+JSON.stringify(r),r.n>10&&r.salto<.25&&r.a<1,r);
+await tap(...q[3]);await A(800);r=await c5(`X('rul')`);await trascina(r[0],r[1],r[0]+2,r[1]-150,220);await A(800);
+f=film(800,P);await tap(...q[3]);r=passi(await f);vedi('fluido anche dopo lo swipe',r.n>10&&r.salto<.25&&r.a>140,r);await tap(...q[0]);await A(900);
+f=film(800,D1);await tap(...q[2]);r=passi(await f);vedi('cifre salgono '+JSON.stringify(r),r.n>12&&r.da===50&&r.a===500,r);
+f=film(800,D1);await tap(...q[1]);r=passi(await f);vedi('cifre scendono',r.n>12&&r.a===250,r);
+f=film(500,'PR().molle().th');await trascina(q[1][0],q[1][1],q[3][0]-60,q[3][1],420);r=passi(await f);vedi('pillola segue il dito '+JSON.stringify(r),r.n>12&&r.salto<.2,r);await A(900);
+await tap(...q[1]);await A(900);const SS=async()=>({...(await st()),passa:JSON.parse(await ev(`return PR().molle().passa`)),y:JSON.parse(await ev(`return Math.round(X('hero').getBoundingClientRect().top)`)),n:JSON.parse(await ev(`return document.querySelectorAll('.tel .fac').length`))});
+const a0=await SS(),riga=await c5(`X('hero').querySelector('.riga')`);
+await trascina(200,riga[1]+60,205,riga[1]-200,320,async()=>{await foto('su'+MODO+ALT);z=await SS()});vedi('su: spunta la formula dopo',z.passa>100,z);await A(1100);z=await SS();vedi('su: formula dopo, 500 g tenuti',z.cur!==a0.cur&&z.y===68&&z.passa===-1&&z.th.startsWith('translateX(100%)'),z);const a1=z;
+await trascina(200,riga[1]-20,205,riga[1]+230,320,async()=>{await foto('giu'+MODO+ALT)});await A(1100);z=await SS();vedi('giu: torna quella di prima',z.cur===a0.cur&&z.y===68,z);
+await trascina(200,riga[1]+60,203,riga[1]-20,500);await A(1000);z=await SS();vedi('su di poco: resta',z.cur===a0.cur&&z.y===68&&z.passa===-1&&z.n===a0.n,z);
+await trascina(200,riga[1]+60,203,riga[1]-20,70);await A(1000);z=await SS();vedi('su di scatto: passa',z.cur!==a0.cur&&z.y===68,z);
+for(let i=0;i<4;i++){await trascina(200,riga[1]+60,203,riga[1]-120,90);await A(90)}await A(1100);z=await SS();vedi('quattro di fila veloci: nessun resto',z.y===68&&z.passa===-1&&z.n===a0.n&&z.cur!==a1.cur,z);
+await ev(`X('back').click()`);await A(1500);z=await st();vedi('poi si richiude nel mazzo',z.cur===-1,z);
+const lim5=JSON.parse(await ev(`const o=[...document.querySelectorAll('.tel .k')];const c=e=>e.querySelector('span span').firstChild.nodeValue;return [c(o[0]),c(o.at(-1))]`));
+await apri(lim5[1]);r=(await SS()).cur;for(let i=0;i<4;i++){await trascina(200,560,203,300,200);await A(900)}z=await SS();vedi('ultima: rimbalza e resta',z.cur===r&&z.passa===-1,z);
+await ev(`X('back').click()`);await A(1500);await apri(lim5[0]);r=(await SS()).cur;await trascina(200,360,203,620,300);await A(1000);z=await SS();vedi('prima: rimbalza e resta',z.cur===r&&z.y===68,z);
+await ev(`X('gira').click()`);await A(1300);z=await SS();vedi('si gira ancora',Math.abs(z.ang)===180,z);
+console.log(`== passa modo ${MODO} alto ${ALT}`);console.log(V.join('\n'));c.kill();process.exit()

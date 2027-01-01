@@ -43,6 +43,22 @@
         "vero"
       ],
       "port": 8793
+    },
+    {
+      "name": "store-colori",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/s/415767189965/scratchpad/store/prova/server.mjs"
+      ],
+      "port": 8794
+    },
+    {
+      "name": "ricettario-numero",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/s/415767189965/scratchpad/numero/prova-mancante.mjs"
+      ],
+      "port": 8795
     }
   ]
 }

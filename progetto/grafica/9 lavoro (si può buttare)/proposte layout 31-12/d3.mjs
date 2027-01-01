@@ -1,0 +1,19 @@
+import {spawn} from 'node:child_process';import fs from 'node:fs';
+const S='/private/tmp/claude-501/s/415767189965/scratchpad/',P=9413;
+const c=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--allow-file-access-from-files','--remote-debugging-port='+P,'--user-data-dir='+S+'cpC','--hide-scrollbars','--window-size=1700,980','about:blank'],{stdio:'ignore'});
+const A=ms=>new Promise(r=>setTimeout(r,ms));let t;for(let i=0;i<40&&!t;i++){await A(200);try{t=(await(await fetch(`http://127.0.0.1:${P}/json`)).json()).find(x=>x.type==='page')}catch{}}
+const w=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>w.onopen=r);let id=0;const M={};w.onmessage=e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')console.log('ERR',m.params.exceptionDetails.exception?.description);if(m.id)M[m.id](m)};
+const s=(method,params={})=>new Promise(r=>{M[++id]=r;w.send(JSON.stringify({id,method,params}))});
+const ev=async x=>{const r=(await s('Runtime.evaluate',{expression:'(async()=>{'+x+'})()',awaitPromise:true,returnByValue:true})).result;return r.exceptionDetails?r.exceptionDetails.exception.description:JSON.stringify(r.result.value)};
+const foto=async n=>{const r=await s('Page.captureScreenshot',{format:'jpeg',quality:80,clip:{x:0,y:0,width:850,height:890,scale:1}});fs.writeFileSync(n+'.jpg',Buffer.from(r.result.data,'base64'))};
+const mouse=(type,x,y)=>s('Input.dispatchMouseEvent',{type,x,y,button:'left',buttons:type==='mouseReleased'?0:1,clickCount:1});
+await s('Runtime.enable');await s('Page.navigate',{url:'file://'+S+'tela/vista/retro.html'});await A(1800);await ev(fs.readFileSync('t0.js','utf8'));
+
+
+const G="return F.map(f=>{const g=f.contentDocument.querySelector('[ref]')._prova.giro();return [Math.round(g[0]),Math.round(g[1].top),Math.round(g[1].height),Math.round(g[2].height),st(f).cur]})";
+const op=c=>ev(`F.forEach(f=>f.contentDocument.querySelector('[ref]')._prova.apri('${c}'))`);const cl=x=>ev(`F.forEach(f=>q(f,'${x}').click())`);
+await op('1235');await A(1500);await foto('i1');await cl('gira');await A(1500);await foto('i2');
+await ev(`F.forEach(f=>q(f,'lista').querySelectorAll('button')[0].click())`);await A(260);await foto('i3');await A(1500);await foto('i4');console.log('simile',await ev(G));
+await cl('back');await A(260);await foto('i5');await A(1300);await foto('i6');console.log('chiusa',await ev(G));
+let peggio=[];await op("2130");await A(1300);for(let n=45;n<89;n++){const r=JSON.parse(await ev(`const f=F[1],d=f.contentDocument,C=[...d.querySelectorAll('.k')];const c5=C[${n}].querySelector('span span').firstChild.nodeValue;d.querySelector('[ref]')._prova.apri(c5);await A(st(f).cur===${n}&&${n}>0?0:${n}?0:1200);q(f,'hero').querySelectorAll('.q')[3].click();const N=q(f,'num');N.value='2000';N.dispatchEvent(new Event('input',{bubbles:true}));const over=[...q(f,'hero').querySelectorAll('.riga')].filter(e=>e.style.display!=='none').filter(e=>{const a=e.children[0].firstElementChild;return a.scrollWidth>a.clientWidth+1||[...e.children].reduce((s,c)=>s+c.scrollWidth,12)>e.clientWidth+1}).length;q(f,'gira').click();await A(${n}?30:30);const sc=[...q(f,'lista').querySelectorAll('button')].filter(b=>b.scrollWidth>b.clientWidth+1).map(b=>b.textContent);const r2=q(f,'r2').scrollWidth>q(f,'r2').clientWidth+1;d.querySelector('[ref]')._prova.zero&&0;return [c5,st(f).cur,over,sc,r2,q(f,'retro').offsetHeight]`));if(r[1]!==n||r[2]||r[3].length||r[4])peggio.push(r);await ev(`q(F[1],'gira').click();await A(20)`)}
+console.log('89 ricette, da guardare:',JSON.stringify(peggio));console.log('err',await ev('return err'));c.kill();process.exit()

@@ -1,0 +1,67 @@
+.pal[data-pal="2"]{padding:0;overflow:hidden;--bordo:16px}
+.pal[data-pal="2"] .vista{position:absolute;inset:0;box-sizing:border-box;padding:0 var(--bordo) 118px;overflow:hidden auto;scrollbar-width:none;display:flex;flex-direction:column;transition:opacity .24s,visibility 0s .24s;opacity:0;visibility:hidden}
+.pal[data-pal="2"] .vista.su{opacity:1;visibility:visible;transition:opacity .24s}
+.pal[data-pal="2"] .vista::-webkit-scrollbar,.pal[data-pal="2"] .fila::-webkit-scrollbar{display:none}
+.pal[data-pal="2"] .testa{flex:none;display:flex;align-items:center;gap:8px;height:44px;margin:0 calc(var(--bordo)*-1);padding:62px var(--bordo) 12px;position:sticky;top:0;z-index:4}
+.pal[data-pal="2"] .testa::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#F2F2F0 86%,rgba(242,242,240,0));opacity:0;transition:opacity .16s}
+.pal[data-pal="2"] .scesa .testa::before{opacity:1}
+.pal[data-pal="2"] h1{flex:1;margin:0;font-size:32px;line-height:44px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pal[data-pal="2"] button{border:0;padding:0;margin:0;color:inherit;background:none;font-size:15px}
+.pal[data-pal="2"] svg{display:block}
+.pal[data-pal="2"] button:focus-visible{outline:3px solid #0088FF;outline-offset:2px}
+.pal[data-pal="2"] .tondo{flex:none;width:44px;height:44px;border-radius:var(--pill);background:#fff;box-shadow:var(--rilievo);display:grid;place-items:center}
+
+.pal[data-pal="2"] .griglia{flex:1 0 auto;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(136px,1fr);gap:14px}
+.pal[data-pal="2"] .atm{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:var(--fuori);text-align:left;isolation:isolate;box-shadow:0 6px 16px -6px rgba(20,20,20,.22)}
+.pal[data-pal="2"] .atm i{display:block;flex:1 1 0;border-radius:0}
+.pal[data-pal="2"] .atm i:first-of-type{flex:0 0 max(56px,30%)}
+.pal[data-pal="2"] .atm b{position:absolute;left:20px;top:16px;font-size:20px;line-height:24px;letter-spacing:-.01em}
+.pal[data-pal="2"] h2{flex:none;margin:18px 0 8px;font-size:20px;line-height:24px;letter-spacing:-.01em}
+.pal[data-pal="2"] .fila{flex:none;display:flex;flex-direction:column;gap:18px}
+.pal[data-pal="2"] .sal{display:block;width:100%;text-align:left}
+.pal[data-pal="2"] .sal em{display:flex;align-items:center;justify-content:space-between;height:24px;margin-bottom:6px;font-style:normal}
+.pal[data-pal="2"] .sal em b{font-size:15px;line-height:20px}
+.pal[data-pal="2"] .sal span{display:flex;height:44px;border-radius:var(--dentro);overflow:hidden;isolation:isolate}
+.pal[data-pal="2"] .sal i{flex:1 1 0;border-radius:0}
+.pal[data-pal="2"] .sal small{display:flex;margin-top:4px;font-size:13px;line-height:18px}.pal[data-pal="2"] .sal u{flex:1 1 0;text-align:center;text-decoration:none;white-space:nowrap}
+.pal[data-pal="2"] .manca{display:inline-block;height:22px;padding:0 10px;border-radius:var(--pill);background:#FBE3E1;color:#A81D17;font-size:13px!important;line-height:22px!important;font-weight:700;white-space:nowrap}
+
+.pal[data-pal="2"] .posto{position:relative;flex:1 0 auto;display:flex}
+.pal[data-pal="2"] .alone{position:absolute;inset:0;border-radius:var(--fuori);filter:blur(20px);transition:opacity .5s;opacity:0}
+.pal[data-pal="2"] .alone.su{opacity:.5}
+.pal[data-pal="2"] .muta .alone{opacity:0;transition:none}
+.pal[data-pal="2"] .foglio{position:relative;flex:1;overflow:hidden;border-radius:var(--fuori);isolation:isolate;transform-origin:0 0;background:#fff}
+.pal[data-pal="2"] .banda{position:absolute;left:0;right:0;top:0;height:100%;overflow:hidden;transition:transform .5s cubic-bezier(.3,1.25,.4,1);touch-action:pan-y;transform:translateY(102%)}
+.pal[data-pal="2"] .banda.via{visibility:hidden;transition:transform .36s cubic-bezier(.4,0,.2,1),visibility 0s .36s}
+.pal[data-pal="2"] .binario{position:absolute;inset:0;will-change:transform}
+.pal[data-pal="2"] .faccia{position:absolute;inset:0;border-radius:0}
+.pal[data-pal="2"] .faccia:first-child{transform:translateX(-100%)}.pal[data-pal="2"] .faccia:last-child{transform:translateX(100%)}
+.pal[data-pal="2"] .cod{position:absolute;left:22px;top:15px;font-size:34px;line-height:36px;letter-spacing:-.02em;font-weight:700;white-space:nowrap}.pal[data-pal="2"] .cod span{font-weight:400}
+.pal[data-pal="2"] .nom{position:absolute;left:22px;top:52px;font-size:15px;line-height:20px;white-space:nowrap;transition:opacity .2s}.pal[data-pal="2"] .nom{display:flex;align-items:center;gap:10px;height:22px}
+.pal[data-pal="2"] .stretta .nom{opacity:0}
+.pal[data-pal="2"] .tocca{position:absolute;inset:0;width:100%;cursor:pointer}.pal[data-pal="2"] .tocca:focus-visible{outline-offset:-6px;border-radius:var(--fuori)}
+.pal[data-pal="2"] .ferma{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:var(--pill);display:grid;place-items:center}
+.pal[data-pal="2"] .ferma::before{content:'';position:absolute;inset:0;border-radius:inherit;background:#fff;box-shadow:var(--rilievo);opacity:0;transform:scale(.6);transition:transform .4s cubic-bezier(.2,1.8,.4,1),opacity .16s}
+.pal[data-pal="2"] .ferma[aria-pressed=true]::before{opacity:1;transform:none}
+.pal[data-pal="2"] .ferma svg{position:relative}
+.pal[data-pal="2"] .ferma[aria-pressed=true]{color:#141414!important}
+.pal[data-pal="2"] .ferma .ch,.pal[data-pal="2"] .ferma[aria-pressed=true] .ap{display:none}.pal[data-pal="2"] .ferma[aria-pressed=true] .ch{display:block}
+.pal[data-pal="2"] .piu{position:absolute;left:14px;right:14px;top:0;height:0;opacity:0;visibility:hidden;transition:opacity .14s,visibility 0s .14s}
+.pal[data-pal="2"] .aperta .piu{opacity:1;visibility:visible;transition:opacity .26s .1s}
+.pal[data-pal="2"] .ric{position:absolute;left:0;top:84px;height:44px;padding:0 18px;border-radius:var(--pill);background:#fff;box-shadow:var(--rilievo);font-weight:700;font-size:16px;color:#141414;white-space:nowrap}
+.pal[data-pal="2"] .vass{position:absolute;left:0;right:0;height:60px;box-sizing:border-box;padding:6px;display:flex;gap:6px;background-color:#fff;border-radius:var(--dentro)}
+.pal[data-pal="2"] .vass button{flex:1 1 0;min-width:0;height:48px;border-radius:calc(var(--dentro) - 6px);font-size:14px;font-weight:700;white-space:nowrap}
+.pal[data-pal="2"] .azioni{flex:none;display:flex;gap:8px;margin-top:14px;height:56px;position:relative;z-index:1}
+.pal[data-pal="2"] .conta{flex:none;width:148px;display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;padding:6px;border-radius:var(--pill);background:#fff;box-shadow:var(--rilievo)}
+.pal[data-pal="2"] .conta button{width:44px;height:44px;border-radius:var(--pill);display:grid;place-items:center}
+.pal[data-pal="2"] .conta span{font-size:13px;line-height:15px;text-align:center}.pal[data-pal="2"] .conta b{display:block;font-size:20px;line-height:20px}
+.pal[data-pal="2"] .azioni .tondo{width:56px;height:56px}
+.pal[data-pal="2"] .altra{flex:1;border-radius:var(--pill);background:#141414;color:#fff;font-size:17px;font-weight:700;white-space:nowrap}
+.pal[data-pal="2"] [aria-disabled=true] svg{opacity:.3}
+.pal[data-pal="2"] .annulla{position:absolute;left:50%;bottom:14px;z-index:3;display:flex;align-items:center;height:56px;box-sizing:border-box;padding:6px 6px 6px 20px;gap:14px;border-radius:var(--pill);background:#fff;box-shadow:var(--rilievo);font-size:15px;white-space:nowrap;transform:translate(-50%,12px);opacity:0;visibility:hidden;transition:transform .35s cubic-bezier(.32,.72,0,1),opacity .2s,visibility 0s .2s}
+.pal[data-pal="2"] .annulla.su{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .35s cubic-bezier(.32,.72,0,1),opacity .2s}
+.pal[data-pal="2"] .annulla button{height:44px;padding:0 16px;border-radius:var(--pill);background:rgba(20,20,20,.07);font-weight:700}
+.pal[data-pal="2"] .muta .cod,.pal[data-pal="2"] .muta .nom,.pal[data-pal="2"] .muta .ferma{opacity:0}
+.pal[data-pal="2"] .cod,.pal[data-pal="2"] .ferma{transition:opacity .2s}
+.pal[data-pal="2"] .tira .ferma[aria-pressed=false]{opacity:0}
+.pal[data-pal="2"] .annulla.solo{height:44px;padding:0 20px;font-weight:700;pointer-events:none}.pal[data-pal="2"] .annulla.solo button{display:none}
